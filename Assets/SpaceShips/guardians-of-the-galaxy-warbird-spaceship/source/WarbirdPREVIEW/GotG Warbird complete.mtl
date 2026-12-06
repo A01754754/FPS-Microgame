@@ -1,0 +1,276 @@
+newmtl cockpitGlass
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl cockpitFrame
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl cockpitCabin
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl chinflaps
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl chinVents
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl shoulderGuns
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl roofVents
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl aft
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl aftMiddle
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl aftGrille
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl aftHeatsinks
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl xhaustBooster
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl boosters
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl tailpipeFalps
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl boosterInnerWinglet
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl boosterHeatsinks
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl undersideWinglets
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl wingIntakes
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl aftInnerWinglet
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl sideWinglets
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl engines
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl engineRivets
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl engineHousing
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl engineDiscs
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl airbrakesHinges
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl airbrakesInner
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl airbrakesOuter
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl ailerons
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl wingExhausts
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl wingVents
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl jowl
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl wingDetails
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl wingtipHeatsinks
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl hullBottom
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl hullTop
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl hullInnerWings
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl hullInner
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl hullInnerEngines
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl topGuns
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl topGunHeatsinks
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl topGunBarrels
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl BFGs
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl BFGheatsinks
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl BFGstruts
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl chinBlastersSockets
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
+newmtl chinBlasters
+Ns 1.11111
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.0784314 0.0784314 0.0784314
+map_Kd GotG Warbird Rocket.png
